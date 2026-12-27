@@ -56,7 +56,7 @@
       setPlan(""); service.value = value; syncAuditFields();
     }
   }
-  document.querySelectorAll("[data-service]").forEach(link => link.addEventListener("click", () => chooseService(link.dataset.service)));
+  document.querySelectorAll("[data-service]").forEach(link => link.addEventListener("click", () => { chooseService(link.dataset.service); if (link.dataset.urgent === "true") { if (auditFields) auditFields.open = true; get("timeline").value = "Within 1 week"; } }));
   const requestedService = new URLSearchParams(window.location.search).get("service");
   if (requestedService) chooseService(requestedService);
   function validatePhone() {
