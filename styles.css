@@ -13,3 +13,5 @@
 @media(max-width:560px){.service-detail .hero{padding:33px 0}.service-detail .section{padding:34px 0}.service-detail .actions .btn{width:100%}.service-detail .hero h1{font-size:clamp(33px,9.3vw,43px)}}
 
 .cost-card{display:flex;flex-direction:column;min-width:0}.cost-card h3{font-size:clamp(26px,3vw,36px);margin:8px 0 14px;letter-spacing:-.04em}.cost-features{list-style:none;padding:0;margin:15px 0 18px;color:#465a71;font-size:14px}.cost-features li{padding:8px 0;border-bottom:1px solid #dfe8f2}.cost-features li:before{content:'✓';color:#007e71;font-weight:900;margin-right:6px}.cost-card .cost-features{flex:1}.cost-card .btn{align-self:start;margin-top:auto}@media(max-width:560px){.cost-card .btn{width:100%}}
+
+.service-detail .links a[aria-current="page"]{color:#9af5dc;text-decoration:underline;text-underline-offset:4px}.detail-footer-links{display:flex;gap:12px;flex-wrap:wrap;color:#e0ecf9}.detail-footer-links a:hover{text-decoration:underline}@media(max-width:600px){.detail-footer-links{width:100%}}

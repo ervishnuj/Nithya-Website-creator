@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nithya-website-creator.vercel.app/</loc></url>
-  <url><loc>https://nithya-website-creator.vercel.app/business-website.html</loc></url>
-  <url><loc>https://nithya-website-creator.vercel.app/clinic-website.html</loc></url>
-  <url><loc>https://nithya-website-creator.vercel.app/industrial-website.html</loc></url>
-  <url><loc>https://nithya-website-creator.vercel.app/website-redesign.html</loc></url>
+  <url><loc>https://nithya-website-creator.vercel.app/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/services.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/portfolio.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/pricing.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/faq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/contact.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/business-website.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/clinic-website.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/industrial-website.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://nithya-website-creator.vercel.app/website-redesign.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://nithya-website-creator.vercel.app/website-development-cost.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

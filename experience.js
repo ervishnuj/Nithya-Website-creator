@@ -38,7 +38,7 @@
   const modal = $("project-modal");
   const projects = {
     resume: {title:"TheResumeRocket",type:"LIVE INDEPENDENT PROJECT",graphic:"Build a stronger resume.",description:"An independent interactive web application for resume creation and job-description matching.",features:["ATS feedback and keyword matching","Resume builder and document export","Responsive web app experience"],url:"https://theresumerocket.com/",external:true},
-    studio: {title:"Nithya Website Creator",type:"LIVE STUDIO WEBSITE",graphic:"A website that connects.",description:"Our own business website, designed to demonstrate a clear customer journey from services to a quote request.",features:["Responsive one-page experience","Interactive service and project previews","Package selection and WhatsApp enquiry flow"],url:"#home",external:false}
+    studio: {title:"Nithya Website Creator",type:"LIVE STUDIO WEBSITE",graphic:"A website that connects.",description:"Our own business website, designed to demonstrate a clear customer journey from services to a quote request.",features:["Responsive multi-page experience","Interactive service and project previews","Package selection and WhatsApp enquiry flow"],url:"/",external:false}
   };
   if (modal && typeof modal.showModal === "function") {
     let opener = null;
@@ -95,7 +95,7 @@
     }
     $("modal-quote").addEventListener("click", closeForNavigation);
     modalLink.addEventListener("click", () => {
-      if (modalLink.getAttribute("href") === "#home") closeForNavigation();
+      if (modalLink.getAttribute("href") === "/") closeForNavigation();
     });
   }
   if ("IntersectionObserver" in window && motionAllowed()) {
