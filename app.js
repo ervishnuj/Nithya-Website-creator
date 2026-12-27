@@ -30,6 +30,10 @@
   const planBox = get("plan-selected");
   const planLabel = get("plan-label");
   let selectedPlan = "";
+  const auditFields = document.querySelector(".extra");
+  function syncAuditFields() {
+    if (auditFields && service.value === "Free website audit") auditFields.open = true;
+  }
   const plans = {
     "Starter website": "Business website",
     "Business / Clinic website": "Hospital / clinic website",
@@ -45,10 +49,11 @@
   get("clear-plan").addEventListener("click", () => setPlan(""));
   service.addEventListener("change", () => {
     if (selectedPlan && service.value !== plans[selectedPlan]) setPlan("");
+    syncAuditFields();
   });
   function chooseService(value) {
     if (Array.from(service.options).some(opt => opt.value === value)) {
-      setPlan(""); service.value = value;
+      setPlan(""); service.value = value; syncAuditFields();
     }
   }
   document.querySelectorAll("[data-service]").forEach(link => link.addEventListener("click", () => chooseService(link.dataset.service)));
