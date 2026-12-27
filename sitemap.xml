@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<!-- <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nithya-website-creator.vercel.app/</loc>
@@ -6,4 +6,11 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+</urlset> -->
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nithya-website-creator.vercel.app/</loc></url>
+  <url><loc>https://nithya-website-creator.vercel.app/business-website.html</loc></url>
+  <url><loc>https://nithya-website-creator.vercel.app/clinic-website.html</loc></url>
+  <url><loc>https://nithya-website-creator.vercel.app/industrial-website.html</loc></url>
 </urlset>
